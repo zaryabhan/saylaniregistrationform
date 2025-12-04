@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saylani registration foam</title>
+</head>
+<body>
+    <center>
+    <img src="saylanititlepage.jpeg" alt="saylanititlepage" width="300" padding-left="50" >
+    <br>
+    <h2>Saylani Online Academy</h2>
+   </center>
+    <form action="verifyinfo.html" method="get">
+        <table align="center" bgcolor="lightgrey" width="450" style="border-radius: 8px;" cellspacing="7px" cellpadding=>
+         <tr>
+            <th colspan="2">Student Registration Form</th>
+         </tr>
+            <tr>
+                <td>Name</td>
+                <td><input type="text" name="name" id="name" style="height: 20px;padding-right: 50px;border-radius: 6px;" placeholder="name" required></td>
+            </tr>   
+            <tr>
+                <td> Father Name</td>
+                <td> <input type="text" name="fname" id="fname" style="height: 20px;padding-right: 50px;border-radius: 6px;" placeholder="fname" required ></td>
+            </tr>
+            <tr>
+                <td>Password</td>
+                <td><input type="password" name="password" id="password" style="height: 20px;padding-right: 50px;border-radius: 6px;" placeholder="password" minlength="8" maxlength="12" required></td>
+            </tr>
+            <tr>
+                <td>Address</td>
+                <td><textarea name="adress" id="adress"  style="padding-bottom: 50px; padding-right: 50px;border-radius: 6px;" placeholder="address"  required></textarea></td>
+            </tr>
+            <tr>
+                <td>Gender</td>
+                <td><input type="radio" name="gender" id="male" value="male"><label for="male">Male</label> <input type="radio" name="gender" id="female" value="female"><label for="female">Female</label></td>
+            </tr>
+            <tr>
+                <td>Language</td>
+                <td><input type="checkbox" name="Language" id="urdu" value="urdu"><label for="urdu">Urdu</label>
+                    <input type="checkbox" name="language" id="english" value="english"><label for="english">English</label>
+                    <input type="checkbox" name="language" id="arabic" value="arabic"><label for="arabic">Arabic</label>
+                    <input type="checkbox" name="language" id="chinese" value="chinese"><label for="chinese">Chinese</label>   
+                </td>
+            </tr>
+            <tr>
+                <td>DOB</td>
+                <td><input type="date" name="dateofbirht" id="dateofbirth"></td>
+            </tr>
+            <tr>
+                <td>Email ID:</td>
+                <td><input type="email" name="email" id="email" style="height: 20px;padding-right: 50px;border-radius: 6px;" placeholder="Email" required></td>
+            </tr>
+            <tr>
+                <td>Mobile Number</td>
+                <td><input type="number" name="Mobilenumber" id="mnumber" value="mnumber" style="height: 20px;padding-right: 50px;border-radius: 6px;" minlength="5" maxlength="8" placeholder="number"  required></td>
+            </tr>
+            <tr>
+                <td>City:</td>
+                <td>
+               <select >
+                <option disabled selected>select your City</option>
+                <option >karachi</option>
+                <option >Hyderabad</option>    
+                <option> Mirpurkhas</option>
+                </select>
+                </td>
+            </tr>
+            <tr>
+                <td>Hobbies:</td>
+                <td>
+                    <select name="" id="" multiple size="">
+                        <option value="cricket">cricket</option>
+                        <option value="badminton">Badminton</option>
+                        <option value="baseball">Baseball</option>
+                    </select>
+            </td>
+            </tr>
+            <tr>
+                <td>Picture Upload:</td>
+                <td><input type="file"> <button>upload</button></td>
+            </tr>
+            <tr>
+                <td colspan="2"align="center"><input type="submit" value="submit"></td>
+            </tr>
+        </table>
+    </form>
+
+</body>
+</html>
